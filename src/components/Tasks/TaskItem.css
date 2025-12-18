@@ -1,0 +1,133 @@
+.task-item-card {
+  display: flex;
+  gap: 16px;
+  padding: 16px;
+  background-color: var(--bg-secondary);
+  border-radius: 8px;
+  border: 1px solid var(--border-color);
+  transition: all 0.2s;
+}
+
+.task-item-card:hover {
+  border-color: var(--accent-primary);
+  box-shadow: 0 2px 4px rgba(125, 17, 40, 0.3);
+}
+
+.task-item-card.completed {
+  opacity: 0.6;
+}
+
+.task-checkbox {
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--border-color);
+  border-radius: 6px;
+  background: var(--bg-card);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: all 0.2s;
+}
+
+.task-checkbox:hover {
+  border-color: var(--accent-primary);
+}
+
+.task-checkbox.checked {
+  background-color: var(--accent-primary);
+  border-color: var(--accent-primary);
+  color: var(--text-primary);
+}
+
+.task-content {
+  flex: 1;
+}
+
+.task-title {
+  font-size: 16px;
+  margin-bottom: 4px;
+  color: var(--text-primary);
+}
+
+.task-item-card.completed .task-title {
+  text-decoration: line-through;
+}
+
+.task-description {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.task-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.priority-tag {
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  text-transform: capitalize;
+}
+
+.priority-tag.high {
+  background-color: rgba(193, 39, 45, 0.3);
+  color: var(--color-red);
+}
+
+.priority-tag.medium {
+  background-color: rgba(245, 230, 211, 0.2);
+  color: var(--color-cream);
+}
+
+.priority-tag.low {
+  background-color: rgba(125, 17, 40, 0.2);
+  color: var(--text-secondary);
+}
+
+.task-badges {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.task-badge {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+
+.task-actions {
+  display: flex;
+  gap: 4px;
+  align-items: flex-start;
+}
+
+.task-actions .icon-button {
+  padding: 6px;
+}
+
+.task-actions .icon-button.danger:hover {
+  background-color: rgba(154, 13, 27, 0.4);
+  color: var(--color-carmine);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(154, 13, 27, 0.5);
+}
+
+@media (max-width: 768px) {
+  .task-item-card {
+    flex-direction: column;
+  }
+
+  .task-actions {
+    flex-direction: row;
+    justify-content: flex-end;
+  }
+}

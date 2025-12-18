@@ -1,0 +1,216 @@
+.focus-container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.focus-header {
+  margin-bottom: 24px;
+}
+
+.focus-header h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.pomodoro-card {
+  text-align: center;
+  padding: 48px 24px;
+  margin-bottom: 24px;
+}
+
+.mode-selector {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  margin-bottom: 48px;
+}
+
+.mode-button {
+  padding: 12px 32px;
+  border: 2px solid var(--border-color);
+  background-color: transparent;
+  color: var(--text-secondary);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  min-width: 120px;
+  text-align: center;
+}
+
+.mode-button:hover {
+  border-color: var(--accent-primary);
+  color: var(--text-primary);
+  background-color: rgba(181, 26, 40, 0.2);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(181, 26, 40, 0.4);
+}
+
+.mode-button.active {
+  background-color: var(--accent-primary);
+  color: var(--text-primary);
+  border-color: var(--color-peach);
+  box-shadow: 0 0 20px rgba(181, 26, 40, 0.6);
+}
+
+.timer-circle {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: conic-gradient(
+    var(--accent-primary) 0deg,
+    var(--accent-primary) calc(var(--progress) * 3.6deg),
+    var(--bg-secondary) calc(var(--progress) * 3.6deg),
+    var(--bg-secondary) 360deg
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 48px;
+  position: relative;
+}
+
+.timer-circle::before {
+  content: '';
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background-color: var(--bg-card);
+}
+
+.timer-display {
+  position: relative;
+  z-index: 1;
+}
+
+.timer-time {
+  font-size: 64px;
+  margin-bottom: 8px;
+  font-variant-numeric: tabular-nums;
+  color: var(--text-primary);
+}
+
+.timer-mode {
+  font-size: 18px;
+  color: var(--text-secondary);
+}
+
+.timer-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.control-button {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  border: none;
+  background-color: var(--accent-primary);
+  color: var(--text-primary);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.control-button:hover {
+  background-color: var(--accent-primary-hover);
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(181, 26, 40, 0.6);
+}
+
+.control-button.play {
+  width: 80px;
+  height: 80px;
+  box-shadow: 0 4px 20px rgba(181, 26, 40, 0.5);
+}
+
+.control-button.reset {
+  background-color: var(--bg-secondary);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-color);
+}
+
+.control-button.reset:hover {
+  background-color: var(--bg-card-hover);
+  color: var(--text-primary);
+  border-color: var(--color-peach);
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 8px 25px rgba(255, 165, 134, 0.4);
+}
+
+.control-button-spacer {
+  width: 64px;
+}
+
+.sessions-count {
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+}
+
+.sessions-label {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+}
+
+.sessions-number {
+  font-size: 36px;
+  color: var(--accent-primary);
+}
+
+.focus-tips {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+}
+
+.focus-tips h3 {
+  margin: 0 0 16px 0;
+  font-size: 18px;
+  color: var(--text-primary);
+}
+
+.tips-list {
+  margin: 0;
+  padding-left: 24px;
+  color: var(--text-secondary);
+}
+
+.tips-list li {
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+@media (max-width: 768px) {
+  .pomodoro-card {
+    padding: 32px 16px;
+  }
+
+  .timer-circle {
+    width: 250px;
+    height: 250px;
+  }
+
+  .timer-circle::before {
+    width: 210px;
+    height: 210px;
+  }
+
+  .timer-time {
+    font-size: 48px;
+  }
+
+  .mode-selector {
+    flex-direction: column;
+  }
+
+  .mode-button {
+    width: 100%;
+  }
+}

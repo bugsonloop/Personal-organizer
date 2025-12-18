@@ -1,0 +1,76 @@
+.note-item {
+  padding: 16px;
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.note-item:hover {
+  border-color: var(--accent-primary);
+  box-shadow: 0 2px 4px rgba(125, 17, 40, 0.2);
+}
+
+.note-item.selected {
+  background-color: rgba(125, 17, 40, 0.2);
+  border-color: var(--accent-primary);
+}
+
+.note-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  gap: 8px;
+}
+
+.note-item-title {
+  font-size: 16px;
+  flex: 1;
+  color: var(--text-primary);
+}
+
+.note-delete {
+  opacity: 0;
+  transition: opacity 0.2s;
+  padding: 4px;
+}
+
+.note-item:hover .note-delete {
+  opacity: 1;
+}
+
+.note-delete:hover {
+  background-color: rgba(193, 39, 45, 0.3);
+  color: var(--color-red);
+}
+
+.note-item-content {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+  line-height: 1.4;
+}
+
+.note-item-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.note-tags {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.note-tag {
+  font-size: 12px;
+  color: var(--accent-primary);
+}
+
+.note-date {
+  font-size: 12px;
+  color: var(--text-muted);
+}

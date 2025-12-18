@@ -1,0 +1,102 @@
+.notes-container {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+  height: calc(100vh - 112px);
+}
+
+.notes-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  overflow: hidden;
+}
+
+.notes-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.notes-header h2 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.notes-header .btn {
+  padding: 10px;
+}
+
+.tag-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.tag-button {
+  padding: 8px 12px;
+  background: none;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 13px;
+}
+
+.tag-button:hover {
+  background-color: rgba(181, 26, 40, 0.3);
+  color: var(--text-primary);
+  border-color: var(--color-peach);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(181, 26, 40, 0.4);
+}
+
+.tag-button.active {
+  background-color: var(--accent-primary);
+  color: var(--color-cream);
+  border-color: var(--color-peach);
+}
+
+.notes-list {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.notes-main {
+  overflow: hidden;
+}
+
+.notes-empty {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.notes-empty h3 {
+  margin: 0 0 8px 0;
+  color: var(--text-primary);
+}
+
+.notes-empty p {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+@media (max-width: 968px) {
+  .notes-container {
+    grid-template-columns: 1fr;
+    height: auto;
+  }
+
+  .notes-sidebar {
+    max-height: 400px;
+  }
+}

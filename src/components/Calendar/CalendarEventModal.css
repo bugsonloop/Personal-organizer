@@ -1,0 +1,30 @@
+.calendar-event-modal {
+  width: 600px;
+  max-width: 90vw;
+}
+
+.modal-date {
+  margin: 4px 0 0 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  user-select: none;
+  color: var(--text-primary);
+}
+
+.checkbox-label input[type="checkbox"] {
+  width: auto;
+  cursor: pointer;
+}
+
+@media (max-width: 768px) {
+  .calendar-event-modal {
+    width: 100%;
+  }
+}
